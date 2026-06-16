@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+env/
+
+# Database (regenerated on run)
+*.db
+*.sqlite
+
+# Sample logs (generated, not source code)
+sample_logs/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
